@@ -1,7 +1,7 @@
 # 得空批改 · Mac 独立版
 
-请前往 [Releases](https://github.com/Ethanchennnn/academic-discussion-mac-downloads/releases) 查看版本说明、系统要求和安装步骤。首次安装请选择以 `AcademicDiscussion-` 开头的 ZIP 安装包。
+[查看最新内测版和安装说明](https://github.com/Ethanchennnn/academic-discussion-mac-downloads/releases/latest)
 
-已安装的用户可在「设备授权」中点击「检查更新」。从 0.9.28 起，发现新版本时也可点击侧栏「设备授权」下方的更新按钮，软件将下载、安装并重新打开。
+首次安装请选择以 `AcademicDiscussion-` 开头的 ZIP。使用 0.9.28 或更早版本的老师，请先归档作文、保存阅读记录并导出加密教学备份，保留旧版和原数据。升级到新的独立版需要手动安装、换领激活码、恢复资料并重新填写 API Key。
 
-请通过私下渠道联系签发者办理设备激活。请勿在公开页面提交设备码、激活码或教学资料。
+如只需排课和月报，可下载 [得空课表](https://github.com/Ethanchennnn/dekong-schedule-mac-downloads/releases/latest)。两款软件分别激活，教学资料不会自动同步。请私下联系签发者办理激活，不要公开设备码、激活码或学生资料。
